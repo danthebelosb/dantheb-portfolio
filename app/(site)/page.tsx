@@ -200,7 +200,8 @@ export default function Home() {
             <div className="md:col-span-5">
               <h2 data-reveal className="text-[clamp(2.4rem,5vw,4.5rem)] font-semibold leading-[.95] tracking-[-.045em]">Vamos <span className="font-serif font-normal italic text-[var(--accent)]">conversar?</span></h2>
               <p data-reveal className="mt-6 max-w-md text-lg leading-relaxed text-[var(--ink)]/70">Conte rapidinho o que você precisa. A mensagem abre direto no meu WhatsApp, e eu respondo pessoalmente.</p>
-              <p data-reveal className="mt-8 text-[var(--ink)]/60">{site.city}<br />Atendimento remoto em todo o Brasil</p>
+              <p data-reveal className="mt-8 text-[var(--ink)]/65">Prefere e-mail? <a href={`mailto:${site.email}`} className="text-[var(--ink)] underline underline-offset-4">{site.email}</a></p>
+              <p data-reveal className="mt-4 text-[var(--ink)]/65">{site.city}<br />Atendimento remoto em todo o Brasil</p>
             </div>
             <div data-reveal className="md:col-span-6 md:col-start-7"><ContactForm whatsapp={site.whatsapp} email={site.email} /></div>
           </div>

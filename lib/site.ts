@@ -5,7 +5,7 @@ export const site = {
   city: 'Poços de Caldas, MG',
   /** Somente dígitos com DDI, ex.: '5535999999999'. Vazio = formulário mostra aviso. */
   whatsapp: '5535999137202',
-  email: '',
+  email: 'danthebelo40@gmail.com',
   instagram: '',
 };
 
