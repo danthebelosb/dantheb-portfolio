@@ -10,3 +10,7 @@ export const site = {
 };
 
 export const linkExt = process.env.NEXT_PUBLIC_LINK_EXT ?? '';
+
+/** Link direto para o WhatsApp, com uma primeira mensagem já escrita. */
+export const waLink = (text = 'Olá, Danthe! Vi seu site e quero conversar sobre um site para minha empresa.') =>
+  `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text)}`;

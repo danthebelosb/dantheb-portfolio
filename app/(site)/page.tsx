@@ -1,7 +1,7 @@
 import Reveal from '../../components/Reveal';
 import { projects } from '../../lib/projects';
-import { linkExt, site } from '../../lib/site';
-import { Footer, Header } from './_components/Chrome';
+import { linkExt, site, waLink } from '../../lib/site';
+import { Footer, Header, WaIcon } from './_components/Chrome';
 import ContactForm from './_components/ContactForm';
 import Deck from './_components/Deck';
 import { BrowserFrame, PhoneFrame, ScrollShot } from './_components/Frames';
@@ -51,7 +51,7 @@ export default function Home() {
                 Crio sites para empresas que querem chegar a essa reunião bem apresentadas: direção de arte de designer gráfico, código moderno e tudo pensado para o cliente entrar em contato.
               </p>
               <div className="flex flex-wrap gap-3">
-                <a href="#contato" className="rounded-full bg-[var(--accent)] px-7 py-4 text-lg font-medium text-white transition-transform hover:-translate-y-0.5">Pedir orçamento</a>
+                <a href={waLink()} target="_blank" rel="noopener" className="inline-flex items-center gap-2.5 rounded-full bg-[var(--accent)] px-7 py-4 text-lg font-medium text-white transition-transform hover:-translate-y-0.5"><WaIcon />Chamar no WhatsApp</a>
                 <a href="#trabalhos" className="rounded-full border border-[var(--ink)]/20 px-7 py-4 text-lg font-medium transition-colors hover:border-[var(--ink)]">Ver trabalhos</a>
               </div>
             </div>
@@ -199,7 +199,9 @@ export default function Home() {
           <div className="mx-auto grid max-w-[1400px] gap-12 rounded-[36px] bg-white px-6 py-16 ring-1 ring-[var(--ink)]/10 md:grid-cols-12 md:px-14 md:py-24">
             <div className="md:col-span-5">
               <h2 data-reveal className="text-[clamp(2.4rem,5vw,4.5rem)] font-semibold leading-[.95] tracking-[-.045em]">Vamos <span className="font-serif font-normal italic text-[var(--accent)]">conversar?</span></h2>
-              <p data-reveal className="mt-6 max-w-md text-lg leading-relaxed text-[var(--ink)]/70">Conte rapidinho o que você precisa. A mensagem abre direto no meu WhatsApp, e eu respondo pessoalmente.</p>
+              <p data-reveal className="mt-6 max-w-md text-lg leading-relaxed text-[var(--ink)]/70">O jeito mais rápido é me chamar direto no WhatsApp. Eu respondo pessoalmente.</p>
+              <a data-reveal href={waLink()} target="_blank" rel="noopener" className="mt-8 inline-flex items-center gap-3 rounded-full bg-[#25D366] px-7 py-4 text-lg font-medium text-[#08210F] transition-transform hover:-translate-y-0.5"><WaIcon />(35) 99913-7202</a>
+              <p data-reveal className="mt-6 text-[var(--ink)]/65">Se preferir, deixe os detalhes no formulário ao lado e a mensagem já sai pronta.</p>
               <p data-reveal className="mt-8 text-[var(--ink)]/65">Prefere e-mail? <a href={`mailto:${site.email}`} className="text-[var(--ink)] underline underline-offset-4">{site.email}</a></p>
               <p data-reveal className="mt-4 text-[var(--ink)]/65">{site.city}<br />Atendimento remoto em todo o Brasil</p>
             </div>

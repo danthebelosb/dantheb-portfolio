@@ -1,6 +1,10 @@
-import { linkExt, site } from '../../../lib/site';
+import { linkExt, site, waLink } from '../../../lib/site';
 
 export const home = linkExt ? 'index.html' : './';
+
+export function WaIcon() {
+  return <svg viewBox="0 0 24 24" className="h-[1.1em] w-[1.1em]" aria-hidden><path fill="currentColor" d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 2.9 2.9 0 00-.9 2.2 5 5 0 001 2.7 11.5 11.5 0 004.4 3.9c1.6.7 2.3.8 3.1.6a2.6 2.6 0 001.7-1.2 2.1 2.1 0 00.2-1.2c-.1-.1-.3-.2-.6-.3z"/></svg>;
+}
 
 export function Logo({ dark = false }: { dark?: boolean }) {
   return (
@@ -21,20 +25,28 @@ export function Header({ base = '' }: { base?: string }) {
         <ul className="hidden items-center gap-8 text-[15px] text-[var(--ink)]/70 md:flex">
           {nav.map(([h, l]) => <li key={h}><a href={`${base}${h}`} className="transition-colors hover:text-[var(--ink)]">{l}</a></li>)}
         </ul>
-        <a href={`${base}#contato`} className="whitespace-nowrap rounded-full bg-[var(--ink)] px-5 py-2.5 text-[15px] font-medium text-[var(--paper)] transition-colors hover:bg-[var(--accent)]">Pedir orçamento</a>
+        <a href={waLink()} target="_blank" rel="noopener" className="inline-flex items-center gap-2 whitespace-nowrap rounded-full bg-[var(--ink)] px-5 py-2.5 text-[15px] font-medium text-[var(--paper)] transition-colors hover:bg-[#1FA855]"><WaIcon /><span className="hidden sm:inline">Chamar no</span> WhatsApp</a>
       </nav>
     </header>
   );
 }
 
+export function WaFloat() {
+  return (
+    <a href={waLink()} target="_blank" rel="noopener" aria-label="Chamar o Danthe no WhatsApp" className="fixed bottom-5 right-5 z-50 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-[1.7rem] text-white shadow-[0_12px_30px_-8px_rgba(0,0,0,.45)] transition-transform hover:scale-105"><WaIcon /></a>
+  );
+}
+
 export function Footer({ base = '' }: { base?: string }) {
   return (
+    <>
+    <WaFloat />
     <footer className="bg-[var(--ink)] text-[var(--paper)]">
       <div className="mx-auto max-w-[1320px] px-5 pb-10 pt-20 md:px-8">
         <p className="max-w-4xl text-[clamp(2.4rem,6vw,5.5rem)] font-semibold leading-[.95] tracking-[-.045em]">
           Vamos fazer sua empresa <span className="font-serif font-normal italic text-[var(--accent-soft)]">parecer o que ela é.</span>
         </p>
-        <a href={`${base}#contato`} className="mt-10 inline-flex rounded-full bg-[var(--accent)] px-7 py-4 text-lg font-medium text-white transition-transform hover:-translate-y-0.5">Pedir orçamento</a>
+        <a href={waLink()} target="_blank" rel="noopener" className="mt-10 inline-flex items-center gap-2.5 rounded-full bg-[#25D366] px-7 py-4 text-lg font-medium text-[#08210F] transition-transform hover:-translate-y-0.5"><WaIcon />Chamar no WhatsApp</a>
         <div className="mt-20 grid gap-8 border-t border-white/15 pt-8 text-sm text-white/65 sm:grid-cols-3">
           <div><Logo dark /><p className="mt-3">Design e desenvolvimento de sites<br />{site.city} · atendimento em todo o Brasil</p></div>
           <ul className="grid gap-2">
@@ -50,5 +62,6 @@ export function Footer({ base = '' }: { base?: string }) {
         </div>
       </div>
     </footer>
+    </>
   );
 }
