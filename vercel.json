@@ -1,0 +1,5 @@
+{
+  "redirects": [
+    { "source": "/:page(construtora|fisioterapia|pousada|index).html", "destination": "/:page", "permanent": true }
+  ]
+}

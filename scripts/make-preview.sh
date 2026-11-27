@@ -2,7 +2,7 @@
 # Builds a private-preview copy of out/ without "_"-prefixed paths (the artifact host reserves them).
 set -euo pipefail
 cd "$(dirname "$0")/.."
-npm run build
+NEXT_PUBLIC_LINK_EXT=.html npm run build
 rm -rf preview && cp -r out preview && cd preview
 rm -f ./*.txt 404.html
 mv _next next-assets

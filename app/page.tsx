@@ -1,7 +1,9 @@
+const ext = process.env.NEXT_PUBLIC_LINK_EXT ?? '';
+
 const demos = [
-  { href: 'construtora.html', nome: 'Basalto Engenharia', seg: 'Construtora e engenharia' },
-  { href: 'fisioterapia.html', nome: 'Âmbar Fisioterapia', seg: 'Clínica de fisioterapia' },
-  { href: 'pousada.html', nome: 'Pousada Caldeira', seg: 'Hospedagem em Poços de Caldas' },
+  { href: `construtora${ext}`, nome: 'Basalto Engenharia', seg: 'Construtora e engenharia' },
+  { href: `fisioterapia${ext}`, nome: 'Âmbar Fisioterapia', seg: 'Clínica de fisioterapia' },
+  { href: `pousada${ext}`, nome: 'Pousada Caldeira', seg: 'Hospedagem em Poços de Caldas' },
 ];
 
 export default function Home() {
