@@ -41,6 +41,7 @@ export function Footer({ base = '' }: { base?: string }) {
             {nav.map(([h, l]) => <li key={h}><a href={`${base}${h}`} className="hover:text-white">{l}</a></li>)}
           </ul>
           <ul className="grid gap-2">
+            {site.whatsapp && <li><a href={`https://wa.me/${site.whatsapp}`} className="hover:text-white">WhatsApp (35) 99913-7202</a></li>}
             {site.email && <li><a href={`mailto:${site.email}`} className="hover:text-white">{site.email}</a></li>}
             {site.instagram && <li><a href={`https://instagram.com/${site.instagram}`} className="hover:text-white">@{site.instagram}</a></li>}
             <li><a href={`${base}privacidade${linkExt}`} className="hover:text-white">Política de privacidade</a></li>

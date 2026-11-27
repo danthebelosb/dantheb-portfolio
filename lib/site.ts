@@ -4,7 +4,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? 'https://dantheb-portfolio-olive.vercel.app',
   city: 'Poços de Caldas, MG',
   /** Somente dígitos com DDI, ex.: '5535999999999'. Vazio = formulário mostra aviso. */
-  whatsapp: '',
+  whatsapp: '5535999137202',
   email: '',
   instagram: '',
 };

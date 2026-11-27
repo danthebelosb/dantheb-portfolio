@@ -163,9 +163,9 @@ export default function Home() {
         <section id="sobre" className="scroll-mt-20 border-y border-[var(--ink)]/10 bg-white/40">
           <div className="mx-auto grid max-w-[1320px] items-center gap-12 px-5 py-24 md:grid-cols-12 md:px-8 md:py-32">
             <div data-reveal className="md:col-span-4">
-              <div className="relative grid aspect-square max-w-[360px] place-items-center overflow-hidden rounded-[32px] bg-[var(--ink)]">
-                <span className="font-serif text-[9rem] italic leading-none text-[var(--paper)]">D</span>
-                <span className="absolute bottom-6 right-6 h-5 w-5 rounded-full bg-[var(--accent)]" />
+              <div className="relative aspect-square max-w-[360px] overflow-hidden rounded-[32px] bg-[var(--ink)]">
+                <img src="img/danthe.webp" alt="Foto do Danthe" loading="lazy" decoding="async" className="h-full w-full object-cover" />
+                <span className="absolute bottom-5 right-5 h-5 w-5 rounded-full bg-[var(--accent)] ring-4 ring-[var(--paper)]" />
               </div>
             </div>
             <div className="md:col-span-7 md:col-start-6">
