@@ -1,4 +1,4 @@
-/** Projetos reais (produtos próprios e acadêmicos) mostrados na home. */
+/** Projetos reais (produtos próprios) mostrados na home. */
 export type Work = {
   id: string;
   shot: string; // prefixo em public/shots: <shot>-desk.webp e <shot>-mob.webp
@@ -47,23 +47,6 @@ export const work: Work[] = [
     url: 'https://fabula-magica-ai.vercel.app',
     urlLabel: 'Abrir o Fábula Mágica',
     bg: 'linear-gradient(135deg,#BFE6FF 0%,#FFE3F1 100%)',
-  },
-  {
-    id: 'cidade',
-    shot: 'cidade',
-    name: 'Cidade dos Valores',
-    context: 'Projeto extensionista em grupo, PUC Minas',
-    summary: 'Jogo web para ensinar valores e cidadania aos alunos surdos do CMAEE Dr. Tarso de Coimbra, em Poços de Caldas.',
-    built: [
-      'Fases em lugares reais da cidade, da escola ao Cristo Redentor',
-      'Perguntas com sinais de Libras e o tradutor VLibras na página',
-      'Minijogo de reciclagem, vidas e progresso salvo no navegador',
-      'Requisitos levantados junto com a escola, por um grupo de cinco alunos',
-    ],
-    stack: ['React', 'Vite', 'Supabase', 'VLibras'],
-    url: 'https://github.com/danthebelosb/seminarios3-noite-2026-01-grupo1',
-    urlLabel: 'Ver o código',
-    bg: 'linear-gradient(135deg,#1B1F3B 0%,#3A2F5B 100%)',
   },
 ];
 

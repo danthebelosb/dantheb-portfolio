@@ -2,7 +2,7 @@
 
 Portfólio do **Danthe Belo**, desenvolvedor full-stack em Poços de Caldas, MG. No ar em **https://www.danthedev.xyz**.
 
-A home apresenta os projetos reais (Welpet, Fábula Mágica e Cidade dos Valores), três sites conceituais para empresas, a stack, um pouco sobre mim e o contato. Os dados dos projetos reais ficam em [`lib/work.ts`](lib/work.ts) e os prints em `public/shots/`.
+A home apresenta os projetos reais (Welpet e Fábula Mágica), três sites conceituais para empresas, a stack, um pouco sobre mim e o contato. Os dados dos projetos reais ficam em [`lib/work.ts`](lib/work.ts) e os prints em `public/shots/`.
 
 ## Sites conceituais
 

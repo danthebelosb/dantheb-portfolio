@@ -45,7 +45,7 @@ export default function Home() {
             </div>
           </div>
           <div className="relative mx-auto mt-16 max-w-[1320px] px-5 pb-20 md:px-8">
-            <Deck items={work.map((w) => ({ demo: w.shot, name: w.name, href: `#${w.id}`, url: host(w.url) }))} />
+            <Deck items={[...work.map((w) => ({ demo: w.shot, name: w.name, href: `#${w.id}`, url: host(w.url) })), ...projects.filter((p) => p.demo === 'pousada').map((p) => ({ demo: p.demo, name: p.name, href: '#sites' }))]} />
           </div>
         </section>
 
