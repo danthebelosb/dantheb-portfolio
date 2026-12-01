@@ -61,9 +61,8 @@ export const work: Work[] = [
       'Requisitos levantados junto com a escola, por um grupo de cinco alunos',
     ],
     stack: ['React', 'Vite', 'Supabase', 'VLibras'],
-    url: 'https://seminarios3-noite-2026-01-grupo1.vercel.app',
-    urlLabel: 'Jogar',
-    repo: 'https://github.com/danthebelosb/seminarios3-noite-2026-01-grupo1',
+    url: 'https://github.com/danthebelosb/seminarios3-noite-2026-01-grupo1',
+    urlLabel: 'Ver o código',
     bg: 'linear-gradient(135deg,#1B1F3B 0%,#3A2F5B 100%)',
   },
 ];
