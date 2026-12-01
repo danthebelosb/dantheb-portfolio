@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 
-const tipos = ['Landing page', 'Site institucional', 'Redesign', 'Ainda não sei'];
+const tipos = ['Site', 'Landing page', 'Sistema ou app', 'Redesign', 'Ainda não sei'];
 
 export default function ContactForm({ whatsapp, email }: { whatsapp: string; email: string }) {
   const [tipo, setTipo] = useState('');
@@ -10,15 +10,15 @@ export default function ContactForm({ whatsapp, email }: { whatsapp: string; ema
   function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const f = new FormData(e.currentTarget);
-    const text = `Olá, Danthe! Sou ${f.get('nome')}${f.get('empresa') ? ` (${f.get('empresa')})` : ''}. Tenho interesse em: ${tipo || 'um site'}.\n\n${f.get('mensagem') ?? ''}`;
+    const text = `Olá, Danthe! Sou ${f.get('nome')}${f.get('empresa') ? ` (${f.get('empresa')})` : ''}. Tenho interesse em: ${tipo || 'um projeto'}.\n\n${f.get('mensagem') ?? ''}`;
     if (whatsapp) window.open(`https://wa.me/${whatsapp}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
-    else if (email) window.location.href = `mailto:${email}?subject=${encodeURIComponent('Orçamento de site')}&body=${encodeURIComponent(text)}`;
+    else if (email) window.location.href = `mailto:${email}?subject=${encodeURIComponent('Contato pelo portfólio')}&body=${encodeURIComponent(text)}`;
     else setStatus('sem-canal');
   }
 
   const input = 'w-full border-b border-[var(--ink)]/25 bg-transparent py-3 text-lg outline-none transition-colors placeholder:text-[var(--ink)]/35 focus:border-[var(--accent)]';
   return (
-    <form onSubmit={onSubmit} className="grid gap-7" aria-label="Pedir orçamento">
+    <form onSubmit={onSubmit} className="grid gap-7" aria-label="Enviar mensagem">
       <fieldset>
         <legend className="text-sm font-medium text-[var(--ink)]/70">O que você precisa?</legend>
         <div className="mt-3 flex flex-wrap gap-2">

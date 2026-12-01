@@ -26,7 +26,7 @@ export default async function Case({ params }: { params: Promise<{ slug: string 
       <Header base={linkExt ? `${up}index.html` : up} />
       <main>
         <section className="mx-auto max-w-[1320px] px-5 pt-14 md:px-8 md:pt-20">
-          <a href={`${linkExt ? `${up}index.html` : up}#trabalhos`} className="text-sm text-[var(--ink)]/60 hover:text-[var(--ink)]">← Todos os trabalhos</a>
+          <a href={`${linkExt ? `${up}index.html` : up}#sites`} className="text-sm text-[var(--ink)]/60 hover:text-[var(--ink)]">← Todos os sites conceituais</a>
           <p className="mt-10 inline-flex rounded-full border border-[var(--accent)]/40 px-3 py-1 text-sm text-[var(--accent)]">Projeto conceitual · empresa fictícia</p>
           <h1 className="mt-5 text-[clamp(3rem,8vw,7.5rem)] font-semibold leading-[.9] tracking-[-.055em]">{p.name}</h1>
           <p className="mt-6 max-w-2xl text-xl leading-relaxed text-[var(--ink)]/70">{p.summary}</p>

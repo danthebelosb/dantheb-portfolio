@@ -5,8 +5,8 @@ import { site } from '../../lib/site';
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: 'Danthe Dev · Sites para empresas em Poços de Caldas e todo o Brasil', template: '%s · Danthe Dev' },
-  description: 'Sites institucionais, landing pages e redesign com direção de arte de designer gráfico e código moderno. Poços de Caldas, MG.',
+  title: { default: 'Danthe Belo · Desenvolvedor full-stack', template: '%s · Danthe Dev' },
+  description: 'Portfólio do Danthe Belo, desenvolvedor full-stack em Poços de Caldas, MG: produtos web com React, Next.js e Supabase, e sites para empresas.',
   openGraph: { type: 'website', locale: 'pt_BR', siteName: 'Danthe Dev', images: [{ url: 'og.png', width: 1200, height: 630 }] },
   twitter: { card: 'summary_large_image' },
 };

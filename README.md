@@ -1,8 +1,10 @@
-# Danthe Dev — portfólio e projetos conceituais
+# Danthe Dev — portfólio
 
-Site pessoal da **Danthe Dev** (Poços de Caldas, MG), com estudos de caso e três sites conceituais completos feitos para mostrar como seria o site de pequenas empresas locais.
+Portfólio do **Danthe Belo**, desenvolvedor full-stack em Poços de Caldas, MG. No ar em **https://www.danthedev.xyz**.
 
-## Projetos conceituais
+A home apresenta os projetos reais (Welpet, Fábula Mágica e Cidade dos Valores), três sites conceituais para empresas, a stack, um pouco sobre mim e o contato. Os dados dos projetos reais ficam em [`lib/work.ts`](lib/work.ts) e os prints em `public/shots/`.
+
+## Sites conceituais
 
 | Projeto | Rota | Segmento |
 |---|---|---|
@@ -40,13 +42,13 @@ Para ver o build: `cd out && python3 -m http.server 4173` e abra http://localhos
 | `NEXT_PUBLIC_SITE_URL` | URL canônica do site (sitemap, robots, metadados) |
 | `PREVIEW=1` | Gera o build com caminhos relativos, para abrir de qualquer URL base |
 
-Dados de contato (WhatsApp, e-mail, cidade) ficam em [`lib/site.ts`](lib/site.ts) e os projetos em [`lib/projects.ts`](lib/projects.ts).
+Dados de contato (WhatsApp, e-mail, cidade, GitHub) ficam em [`lib/site.ts`](lib/site.ts), os projetos reais em [`lib/work.ts`](lib/work.ts) e os sites conceituais em [`lib/projects.ts`](lib/projects.ts).
 
 ## Estrutura
 
 ```
 app/
-├── (site)/            # Página inicial, estudos de caso e privacidade
+├── (site)/            # Home (portfólio), estudos de caso e privacidade
 ├── construtora/       # Basalto Engenharia
 ├── fisioterapia/      # Âmbar Fisioterapia
 └── pousada/           # Pousada Caldeira

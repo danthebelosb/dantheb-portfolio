@@ -2,9 +2,9 @@
 import { useEffect, useState } from 'react';
 import { BrowserFrame } from './Frames';
 
-type Item = { demo: string; name: string; href: string };
+type Item = { demo: string; name: string; href: string; url?: string };
 
-/** Cover-flow of the three demos. Auto-advances; pauses on hover and when reduced motion is requested. */
+/** Cover-flow of three projects. Auto-advances; pauses on hover and when reduced motion is requested. */
 export default function Deck({ items }: { items: Item[] }) {
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
@@ -33,7 +33,7 @@ export default function Deck({ items }: { items: Item[] }) {
               className={`absolute inset-x-[6%] top-0 block cursor-pointer transition-all duration-[900ms] ease-[cubic-bezier(.2,.7,.2,1)] [transform-style:preserve-3d] ${style}`}
             >
               <span className="sr-only">{pos === 0 ? `Abrir o site ${it.name}` : `Mostrar ${it.name}`}</span>
-              <BrowserFrame src={`shots/${it.demo}-desk.webp`} alt="" url={`${it.demo}.exemplo.com.br`} priority={i === 0} />
+              <BrowserFrame src={`shots/${it.demo}-desk.webp`} alt="" url={it.url ?? `${it.demo}.exemplo.com.br`} priority={i === 0} />
             </button>
           );
         })}
